@@ -8,6 +8,12 @@ Focused on problem-solving and service quality, leveraging a diverse tech stack 
 ---
 
 ## 💼 Work Experience
+### 🟨 Mnet Plus(CJ ENM) | Backend Developer *(Sep 2025 - Present)*
+- Maintained and developed backend for **Mnet Plus**, global K-pop content and fan interaction platform with **20M MAU**.
+- Enhanced the live streaming service.
+- Built the advertising system from scratch.
+
+---
 
 ### 🟦 Growdle Inc. | Backend Developer *(May 2024 – May 2025)*
 - Developed and operated the backend for **Pick2Sell**, an AI-powered semi-automatic purchasing tool.
@@ -38,7 +44,7 @@ Focused on problem-solving and service quality, leveraging a diverse tech stack 
 
 ## 🛠️ Skills
 
-- **Backend:** Python (Django, FastAPI, Celery), Java (Spring, Spring Boot, Spring Batch), TypeScript (NestJS)
+- **Backend:** Python (Django, FastAPI, Celery), Java/Kotlin (Spring, Spring Boot, Spring Batch), TypeScript (NestJS)
 - **Containers:** Docker 🐳, Kubernetes ☸️
 - **Cloud & Infra:** AWS (EC2, ECS, EKS, S3, SQS, SNS, Lambda, MQ, Elasticache, Elasticsearch, EventBridge)
 - **Databases:** PostgreSQL, MySQL, DynamoDB, Redis, Elasticsearch
