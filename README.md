@@ -1,84 +1,50 @@
-# 👋 Hi, I'm Hyunwook Kim
+# 👋 Hyunwook Kim
 
-🚀 Backend developer passionate about building robust, scalable services.  
-Have hands-on experience in AI-powered commerce solutions and high-traffic service architecture.  
-Especially interested in **digital healthcare 🏥, mobility 🚗, and commerce services 🛒**.  
-Focused on problem-solving and service quality, leveraging a diverse tech stack and strong collaboration skills.
+Backend developer in Seoul. I build and operate services that have to stay up under real traffic:
+live streaming, ads, commerce, and food delivery.
 
----
+## 🚀 Now
 
-## 💼 Work Experience
-### 🟨 Mnet Plus(CJ ENM) | Backend Developer *(Sep 2025 - Present)*
-- Maintained and developed backend for **Mnet Plus**, global K-pop content and fan interaction platform with **20M MAU**.
-- Enhanced the live streaming service.
-- Built the advertising system from scratch.
+**Mnet Plus (CJ ENM)** - Backend Developer, Sep 2025 - Present
 
----
+Global K-pop content and fan platform, 20M MAU.
 
-### 🟦 Growdle Inc. | Backend Developer *(May 2024 – May 2025)*
-- Developed and operated the backend for **Pick2Sell**, an AI-powered semi-automatic purchasing tool.
-- Built API servers integrating Korean open markets and Chinese sourcing malls.
-- Developed core commerce features: product data collection, image translation/processing, order and delivery management.
-- Enhanced service stability and handled high-traffic scenarios.
+- Live streaming: shipped Live Rewind and Scheduled Live Streaming
+- Advertising: built the ad system from scratch
+- Migrating legacy Kotlin Spring services to Rust
 
-**Key Projects**
-- ⚡️ **AI Image Processing Server Autoscaling:** Improved processing speed by 230% with RabbitMQ-based autoscaling.
-- 🌐 **Unified External Product Data Fetching:** Achieved 99.99% success rate by integrating OpenAPIs and mirror servers.
-- 🧩 **Order Feature Stabilization:** Standardized order APIs and achieved 0 VOC.
-- 📱 **Mobile App Backend & Project Management:** Released mobile app MVP in 3 months with 4.9 app store rating.
+## 💼 Before
 
----
+**Growdle** - Backend Developer, May 2024 - May 2025
 
-### 🟥 Yogiyo (Delivery Hero Korea) | Backend Developer *(May 2021 – April 2024)*
-- Maintained and developed backend systems for Korea’s leading food delivery platform.
-- Led and contributed to marketing admin, coupon, review, and order microservice projects, collaborating in a global and cross-functional environment.
+Pick2Sell, an AI-assisted sourcing tool connecting Korean open markets and Chinese sourcing malls.
 
-**Key Projects**
-- 🏷️ **Marketing Admin Service Development :** Developed admin tools for marketers (coupon, store coupon); improved slow query performance from 15s to 4s (70% faster) and managed a team of four Vietnamese developers.
-- 🎟️ **Coupon Domain Development & Maintenance :** Built regional targeting coupon features for marketing cost optimization and developed pause functionality, saving 10% of weekly backend developer resources.
-- 📝 **Review Microservice Migration & Maintenance :** Developed new menu review services; designed DB schema for legacy compatibility and contributed to a 10% increase in total reviews.
-- 🛒 **Order Microservice Development & Maintenance :** Separated user-facing order APIs and refactored legacy codebase.
-- 🎁 **Integration with External Gift Service :** Streamlined authentication and developed API handlers for external gift service integration.
+- Autoscaled the AI image processing servers on RabbitMQ queue depth: 230% faster processing
+- Unified external product data fetching across OpenAPIs and mirror servers: 99.99% success rate
+- Standardized the order APIs: 0 VOC after release
+- Shipped the mobile app backend MVP in 3 months
 
----
+**Yogiyo (Delivery Hero Korea)** - Backend Developer, May 2021 - Apr 2024
 
-## 🛠️ Skills
+Coupon, marketing admin, review, and order microservices for a nationwide food delivery platform.
 
-- **Backend:** Python (Django, FastAPI, Celery), Java/Kotlin (Spring, Spring Boot, Spring Batch), TypeScript (NestJS)
-- **Containers:** Docker 🐳, Kubernetes ☸️
-- **Cloud & Infra:** AWS (EC2, ECS, EKS, S3, SQS, SNS, Lambda, MQ, Elasticache, Elasticsearch, EventBridge)
-- **Databases:** PostgreSQL, MySQL, DynamoDB, Redis, Elasticsearch
-- **Monitoring:** Grafana 📊, Kibana, New Relic, Datadog
-- **Collaboration:** Slack 💬, Confluence, Jira, OpsGenie, G-Suite, Notion
+- Marketing admin: cut a 15s query to 4s, led a team of four developers in Vietnam
+- Coupons: regional targeting and pause features, saving 10% of weekly backend effort
+- Reviews: migrated to a new microservice with a legacy-compatible schema, total reviews up 10%
+- Orders: split user-facing order APIs out of the legacy codebase
 
----
+## 🛠️ Stack
 
-## 📚 Learning & Growth
+| Area      | Tools                                                             |
+|-----------|-------------------------------------------------------------------|
+| Languages | Rust, Kotlin, Java, Python, TypeScript                            |
+| Framework | Spring Boot, Spring Batch, Django, FastAPI, NestJS                |
+| Data      | PostgreSQL, MySQL, MongoDB, DynamoDB, Redis, Elasticsearch        |
+| Infra     | AWS (EKS, ECS, SQS, SNS, Lambda, S3), Kubernetes, Docker          |
+| Observe   | Datadog, Grafana, Kibana, New Relic                               |
 
-- 📖 Technical book studies (Head First Design Patterns, Microservices Patterns, Clean Code, Effective Python 2nd, Docker/Kubernetes)
-- 🏅 Completed in-house retrospective facilitator training program
-- 👨‍🏫 Instructor for Linux & Django at SeSAC AI Developer Training (lecture rating: 4.6/5.0)
-- 💻 42 Seoul: Advanced Linux/networking with C, C++
+## 📚 Also
 
----
-
-## 🏆 Side Projects
-
-- 🗨️ Naver Campus Hackday 2020: Developed Naver TalkTalk Android app
-- 🛠️ Side projects: YamApp, Toontime (up to 1,000 MAU)
-
----
-
-## 🎓 Education
-
-- 🎓 Yonsei University, Mirae Campus – B.Eng. in Computer Engineerings
-
----
-
-## 📝 Certifications
-
-- 🏅 Engineer Information Processing (2019)
-
----
-
-✨ Thanks for visiting! ✨
+- Taught Linux and Django at SeSAC AI Developer Training (rated 4.6 / 5.0)
+- 42 Seoul: systems and networking in C and C++ ([webserv](https://github.com/davkim1030/webserv))
+- B.Eng. in Computer Engineering, Yonsei University Mirae Campus
